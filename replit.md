@@ -26,22 +26,52 @@ A comprehensive calculator portal website inspired by calculator.net, featuring 
 ## Features
 - Navigation menu with calculator categories
 - Search functionality across all calculators
-- 10 working calculators (MVP):
-  - Map Calculator
-  - Bottleneck Calculator
-  - Concrete Calculator
-  - Palworld Breeding Calculator
-  - Cubic Yard Calculator
-  - Board Foot Calculator
+- 21 working calculators across 8 categories:
+  
+  **Financial (4)**
   - CD Interest Calculator
   - RV Loan Calculator
+  - Dave Ramsey Investment Calculator
+  - Markup Calculator
+  
+  **Construction (5)**
+  - Concrete Calculator
+  - Cubic Yard Calculator
+  - Board Foot Calculator
   - Stair Calculator
+  - Asphalt Calculator
+  
+  **Technology (2)**
+  - Bottleneck Calculator
+  - Voltage Drop Calculator
+  
+  **Business (4)**
   - Freelance Rate Calculator
+  - Overtime Calculator
+  - Calculadora de Horas (Spanish)
+  - Cálculo da Hora (Portuguese)
+  
+  **Gaming (3)**
+  - Palworld Breeding Calculator
+  - Blox Fruits Calculator
+  - Terminus Calculator
+  
+  **Academic (1)**
+  - Calculator Bacalaureat
+  
+  **Math (1)**
+  - RREF Calculator
+  
+  **Other (1)**
+  - Map Calculator
+
 - Mobile-responsive design
 - Clean, professional layout
+- XSS protection on all forms
+- Server-side validation
 
 ## Next Phase
-- Add remaining 30+ calculators
+- Add remaining 20+ calculators from calculator.net
 - Implement calculation history
 - Add favorites/bookmarking
 - Advanced search with autocomplete

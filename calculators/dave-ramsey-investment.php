@@ -18,16 +18,21 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($err = validate_number_range($annual_return, 'Annual return', 0, 100)) $errors[] = $err;
     
     if (empty($errors)) {
-        $monthly_rate = $annual_return / 100 / 12;
         $months = $years * 12;
+        $total_contributions = $initial_investment + ($monthly_contribution * $months);
         
-        $future_value = $initial_investment * pow(1 + $monthly_rate, $months);
-        
-        if ($monthly_contribution > 0) {
-            $future_value += $monthly_contribution * ((pow(1 + $monthly_rate, $months) - 1) / $monthly_rate);
+        if ($annual_return == 0) {
+            // Special case: 0% return means no growth, so future value equals total contributions
+            $future_value = $total_contributions;
+        } else {
+            $monthly_rate = $annual_return / 100 / 12;
+            $future_value = $initial_investment * pow(1 + $monthly_rate, $months);
+            
+            if ($monthly_contribution > 0) {
+                $future_value += $monthly_contribution * ((pow(1 + $monthly_rate, $months) - 1) / $monthly_rate);
+            }
         }
         
-        $total_contributions = $initial_investment + ($monthly_contribution * $months);
         $total_earnings = $future_value - $total_contributions;
         
         $result = [
