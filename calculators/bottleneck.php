@@ -1,6 +1,7 @@
 <?php
 $pageTitle = 'PC Bottleneck Calculator';
 require_once '../includes/header.php';
+require_once '../includes/helpers.php';
 
 $result = null;
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -46,19 +47,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <form method="POST" class="calculator-form">
         <div class="form-group">
             <label for="cpu_score">CPU Benchmark Score:</label>
-            <input type="number" id="cpu_score" name="cpu_score" required value="<?php echo $_POST['cpu_score'] ?? ''; ?>">
+            <input type="number" id="cpu_score" name="cpu_score" required value="<?php echo sanitize_output($_POST['cpu_score'] ?? ''); ?>">
             <small>Enter your CPU benchmark score (e.g., PassMark or similar)</small>
         </div>
         
         <div class="form-group">
             <label for="gpu_score">GPU Benchmark Score:</label>
-            <input type="number" id="gpu_score" name="gpu_score" required value="<?php echo $_POST['gpu_score'] ?? ''; ?>">
+            <input type="number" id="gpu_score" name="gpu_score" required value="<?php echo sanitize_output($_POST['gpu_score'] ?? ''); ?>">
             <small>Enter your GPU benchmark score (e.g., 3DMark or similar)</small>
         </div>
         
         <div class="form-group">
             <label for="ram">RAM (GB):</label>
-            <input type="number" id="ram" name="ram" required value="<?php echo $_POST['ram'] ?? ''; ?>">
+            <input type="number" id="ram" name="ram" required value="<?php echo sanitize_output($_POST['ram'] ?? ''); ?>">
             <small>Enter your total system RAM in gigabytes</small>
         </div>
         

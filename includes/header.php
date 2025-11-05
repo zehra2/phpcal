@@ -36,10 +36,6 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
                     <ul class="dropdown-menu">
                         <li><a href="/calculators/cd-interest.php">CD Interest</a></li>
                         <li><a href="/calculators/rv-loan.php">RV Loan</a></li>
-                        <li><a href="/calculators/land-loan.php">Land Loan</a></li>
-                        <li><a href="/calculators/sba-loan.php">SBA Loan</a></li>
-                        <li><a href="/calculators/markup.php">Markup</a></li>
-                        <li><a href="/calculators/cap-rate.php">Cap Rate</a></li>
                     </ul>
                 </li>
                 <li class="dropdown">
@@ -49,31 +45,15 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
                         <li><a href="/calculators/cubic-yard.php">Cubic Yard</a></li>
                         <li><a href="/calculators/board-foot.php">Board Foot</a></li>
                         <li><a href="/calculators/stair.php">Stair</a></li>
-                        <li><a href="/calculators/asphalt.php">Asphalt</a></li>
                     </ul>
                 </li>
-                <li class="dropdown">
-                    <a href="#" class="dropdown-toggle">Technology</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="/calculators/bottleneck.php">Bottleneck</a></li>
-                        <li><a href="/calculators/voltage-drop.php">Voltage Drop</a></li>
-                    </ul>
-                </li>
-                <li class="dropdown">
-                    <a href="#" class="dropdown-toggle">Business</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="/calculators/freelance-rate.php">Freelance Rate</a></li>
-                        <li><a href="/calculators/overtime.php">Overtime</a></li>
-                        <li><a href="/calculators/ohio-paycheck.php">Ohio Paycheck</a></li>
-                    </ul>
-                </li>
+                <li><a href="/calculators/bottleneck.php">Technology</a></li>
+                <li><a href="/calculators/freelance-rate.php">Business</a></li>
                 <li class="dropdown">
                     <a href="#" class="dropdown-toggle">More</a>
                     <ul class="dropdown-menu">
-                        <li><a href="/calculators/palworld-breeding.php">Gaming</a></li>
-                        <li><a href="/calculators/cumulative-gpa.php">Academic</a></li>
-                        <li><a href="/calculators/determinant.php">Math</a></li>
-                        <li><a href="/calculators/ffmi.php">Health</a></li>
+                        <li><a href="/calculators/palworld-breeding.php">Palworld Breeding</a></li>
+                        <li><a href="/calculators/map.php">Map Calculator</a></li>
                     </ul>
                 </li>
             </ul>

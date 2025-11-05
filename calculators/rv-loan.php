@@ -1,6 +1,7 @@
 <?php
 $pageTitle = 'RV Loan Calculator';
 require_once '../includes/header.php';
+require_once '../includes/helpers.php';
 
 $result = null;
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -40,17 +41,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <form method="POST" class="calculator-form">
         <div class="form-group">
             <label for="loan_amount">RV Price ($):</label>
-            <input type="number" step="any" id="loan_amount" name="loan_amount" required value="<?php echo $_POST['loan_amount'] ?? ''; ?>">
+            <input type="number" step="any" id="loan_amount" name="loan_amount" required value="<?php echo sanitize_output($_POST['loan_amount'] ?? ''); ?>">
         </div>
         
         <div class="form-group">
             <label for="down_payment">Down Payment ($):</label>
-            <input type="number" step="any" id="down_payment" name="down_payment" required value="<?php echo $_POST['down_payment'] ?? ''; ?>">
+            <input type="number" step="any" id="down_payment" name="down_payment" required value="<?php echo sanitize_output($_POST['down_payment'] ?? ''); ?>">
         </div>
         
         <div class="form-group">
             <label for="interest_rate">Interest Rate (%):</label>
-            <input type="number" step="any" id="interest_rate" name="interest_rate" required value="<?php echo $_POST['interest_rate'] ?? ''; ?>">
+            <input type="number" step="any" id="interest_rate" name="interest_rate" required value="<?php echo sanitize_output($_POST['interest_rate'] ?? ''); ?>">
         </div>
         
         <div class="form-group">

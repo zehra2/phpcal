@@ -1,6 +1,7 @@
 <?php
 $pageTitle = 'Palworld Breeding Calculator';
 require_once '../includes/header.php';
+require_once '../includes/helpers.php';
 
 $pals = [
     'Lamball' => 10, 'Cattiva' => 15, 'Chikipi' => 20, 'Lifmunk' => 25,

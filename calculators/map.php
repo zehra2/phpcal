@@ -1,6 +1,7 @@
 <?php
 $pageTitle = 'Map Calculator';
 require_once '../includes/header.php';
+require_once '../includes/helpers.php';
 
 $result = null;
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -37,26 +38,26 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <h3>Point 1 Coordinates</h3>
         <div class="form-group">
             <label for="lat1">Latitude 1:</label>
-            <input type="number" step="any" id="lat1" name="lat1" required value="<?php echo $_POST['lat1'] ?? ''; ?>">
+            <input type="number" step="any" id="lat1" name="lat1" required value="<?php echo sanitize_output($_POST['lat1'] ?? ''); ?>">
             <small>Enter latitude (-90 to 90)</small>
         </div>
         
         <div class="form-group">
             <label for="lon1">Longitude 1:</label>
-            <input type="number" step="any" id="lon1" name="lon1" required value="<?php echo $_POST['lon1'] ?? ''; ?>">
+            <input type="number" step="any" id="lon1" name="lon1" required value="<?php echo sanitize_output($_POST['lon1'] ?? ''); ?>">
             <small>Enter longitude (-180 to 180)</small>
         </div>
         
         <h3>Point 2 Coordinates</h3>
         <div class="form-group">
             <label for="lat2">Latitude 2:</label>
-            <input type="number" step="any" id="lat2" name="lat2" required value="<?php echo $_POST['lat2'] ?? ''; ?>">
+            <input type="number" step="any" id="lat2" name="lat2" required value="<?php echo sanitize_output($_POST['lat2'] ?? ''); ?>">
             <small>Enter latitude (-90 to 90)</small>
         </div>
         
         <div class="form-group">
             <label for="lon2">Longitude 2:</label>
-            <input type="number" step="any" id="lon2" name="lon2" required value="<?php echo $_POST['lon2'] ?? ''; ?>">
+            <input type="number" step="any" id="lon2" name="lon2" required value="<?php echo sanitize_output($_POST['lon2'] ?? ''); ?>">
             <small>Enter longitude (-180 to 180)</small>
         </div>
         

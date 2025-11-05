@@ -18,7 +18,7 @@ $featuredCalculators = [
 
 <div class="hero-section">
     <h1>Welcome to Calculator Portal</h1>
-    <p>Your comprehensive collection of 40+ specialized calculators for all your needs</p>
+    <p>Your comprehensive collection of 10 specialized calculators for all your needs</p>
 </div>
 
 <div class="featured-calculators">
@@ -38,14 +38,12 @@ $featuredCalculators = [
     <div class="categories-grid">
         <?php
         $categories = [
-            ['name' => 'Financial', 'icon' => '💵', 'count' => 10],
-            ['name' => 'Construction', 'icon' => '🔨', 'count' => 6],
-            ['name' => 'Technology', 'icon' => '⚡', 'count' => 2],
-            ['name' => 'Business', 'icon' => '📊', 'count' => 6],
-            ['name' => 'Academic', 'icon' => '🎓', 'count' => 4],
-            ['name' => 'Math', 'icon' => '🔢', 'count' => 7],
-            ['name' => 'Gaming', 'icon' => '🎮', 'count' => 3],
-            ['name' => 'Health', 'icon' => '⚕️', 'count' => 4],
+            ['name' => 'Financial', 'icon' => '💵', 'count' => 2],
+            ['name' => 'Construction', 'icon' => '🔨', 'count' => 4],
+            ['name' => 'Technology', 'icon' => '⚡', 'count' => 1],
+            ['name' => 'Business', 'icon' => '📊', 'count' => 1],
+            ['name' => 'Gaming', 'icon' => '🎮', 'count' => 1],
+            ['name' => 'Other', 'icon' => '🗺️', 'count' => 1],
         ];
         
         foreach ($categories as $cat):

@@ -1,6 +1,7 @@
 <?php
 $pageTitle = 'Board Foot Calculator';
 require_once '../includes/header.php';
+require_once '../includes/helpers.php';
 
 $result = null;
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -31,22 +32,22 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <form method="POST" class="calculator-form">
         <div class="form-group">
             <label for="thickness">Thickness (inches):</label>
-            <input type="number" step="any" id="thickness" name="thickness" required value="<?php echo $_POST['thickness'] ?? ''; ?>">
+            <input type="number" step="any" id="thickness" name="thickness" required value="<?php echo sanitize_output($_POST['thickness'] ?? ''); ?>">
         </div>
         
         <div class="form-group">
             <label for="width">Width (inches):</label>
-            <input type="number" step="any" id="width" name="width" required value="<?php echo $_POST['width'] ?? ''; ?>">
+            <input type="number" step="any" id="width" name="width" required value="<?php echo sanitize_output($_POST['width'] ?? ''); ?>">
         </div>
         
         <div class="form-group">
             <label for="length">Length (feet):</label>
-            <input type="number" step="any" id="length" name="length" required value="<?php echo $_POST['length'] ?? ''; ?>">
+            <input type="number" step="any" id="length" name="length" required value="<?php echo sanitize_output($_POST['length'] ?? ''); ?>">
         </div>
         
         <div class="form-group">
             <label for="quantity">Quantity (pieces):</label>
-            <input type="number" id="quantity" name="quantity" required value="<?php echo $_POST['quantity'] ?? '1'; ?>">
+            <input type="number" id="quantity" name="quantity" required value="<?php echo sanitize_output($_POST['quantity'] ?? '1'); ?>">
         </div>
         
         <button type="submit" class="btn">Calculate Board Feet</button>

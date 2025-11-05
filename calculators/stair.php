@@ -1,6 +1,7 @@
 <?php
 $pageTitle = 'Stair Calculator';
 require_once '../includes/header.php';
+require_once '../includes/helpers.php';
 
 $result = null;
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -36,19 +37,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <form method="POST" class="calculator-form">
         <div class="form-group">
             <label for="total_rise">Total Rise (inches):</label>
-            <input type="number" step="any" id="total_rise" name="total_rise" required value="<?php echo $_POST['total_rise'] ?? ''; ?>">
+            <input type="number" step="any" id="total_rise" name="total_rise" required value="<?php echo sanitize_output($_POST['total_rise'] ?? ''); ?>">
             <small>Vertical height from floor to floor</small>
         </div>
         
         <div class="form-group">
             <label for="ideal_rise">Ideal Rise per Step (inches):</label>
-            <input type="number" step="any" id="ideal_rise" name="ideal_rise" value="<?php echo $_POST['ideal_rise'] ?? '7.5'; ?>">
+            <input type="number" step="any" id="ideal_rise" name="ideal_rise" value="<?php echo sanitize_output($_POST['ideal_rise'] ?? '7.5'); ?>">
             <small>Recommended: 7-7.75 inches</small>
         </div>
         
         <div class="form-group">
             <label for="ideal_run">Ideal Run per Step (inches):</label>
-            <input type="number" step="any" id="ideal_run" name="ideal_run" value="<?php echo $_POST['ideal_run'] ?? '10'; ?>">
+            <input type="number" step="any" id="ideal_run" name="ideal_run" value="<?php echo sanitize_output($_POST['ideal_run'] ?? '10'); ?>">
             <small>Recommended: 10-11 inches</small>
         </div>
         

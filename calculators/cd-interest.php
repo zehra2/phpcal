@@ -1,6 +1,7 @@
 <?php
 $pageTitle = 'CD Interest Calculator';
 require_once '../includes/header.php';
+require_once '../includes/helpers.php';
 
 $result = null;
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -30,17 +31,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <form method="POST" class="calculator-form">
         <div class="form-group">
             <label for="principal">Initial Deposit ($):</label>
-            <input type="number" step="any" id="principal" name="principal" required value="<?php echo $_POST['principal'] ?? ''; ?>">
+            <input type="number" step="any" id="principal" name="principal" required value="<?php echo sanitize_output($_POST['principal'] ?? ''); ?>">
         </div>
         
         <div class="form-group">
             <label for="rate">Annual Interest Rate (%):</label>
-            <input type="number" step="any" id="rate" name="rate" required value="<?php echo $_POST['rate'] ?? ''; ?>">
+            <input type="number" step="any" id="rate" name="rate" required value="<?php echo sanitize_output($_POST['rate'] ?? ''); ?>">
         </div>
         
         <div class="form-group">
             <label for="years">Term (years):</label>
-            <input type="number" step="any" id="years" name="years" required value="<?php echo $_POST['years'] ?? ''; ?>">
+            <input type="number" step="any" id="years" name="years" required value="<?php echo sanitize_output($_POST['years'] ?? ''); ?>">
         </div>
         
         <div class="form-group">

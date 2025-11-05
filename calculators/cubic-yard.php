@@ -1,6 +1,7 @@
 <?php
 $pageTitle = 'Cubic Yard Calculator';
 require_once '../includes/header.php';
+require_once '../includes/helpers.php';
 
 $result = null;
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -43,19 +44,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         
         <div class="form-group">
             <label for="length">Length/Diameter (feet):</label>
-            <input type="number" step="any" id="length" name="length" required value="<?php echo $_POST['length'] ?? ''; ?>">
+            <input type="number" step="any" id="length" name="length" required value="<?php echo sanitize_output($_POST['length'] ?? ''); ?>">
             <small>For circular, enter diameter</small>
         </div>
         
         <div class="form-group" id="widthGroup">
             <label for="width">Width (feet):</label>
-            <input type="number" step="any" id="width" name="width" value="<?php echo $_POST['width'] ?? ''; ?>">
+            <input type="number" step="any" id="width" name="width" value="<?php echo sanitize_output($_POST['width'] ?? ''); ?>">
             <small>Only for rectangular shape</small>
         </div>
         
         <div class="form-group">
             <label for="depth">Depth/Height (feet):</label>
-            <input type="number" step="any" id="depth" name="depth" required value="<?php echo $_POST['depth'] ?? ''; ?>">
+            <input type="number" step="any" id="depth" name="depth" required value="<?php echo sanitize_output($_POST['depth'] ?? ''); ?>">
         </div>
         
         <button type="submit" class="btn">Calculate Volume</button>

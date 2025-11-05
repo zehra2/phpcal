@@ -1,6 +1,7 @@
 <?php
 $pageTitle = 'Concrete Calculator';
 require_once '../includes/header.php';
+require_once '../includes/helpers.php';
 
 $result = null;
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -36,17 +37,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <form method="POST" class="calculator-form">
         <div class="form-group">
             <label for="length">Length (feet):</label>
-            <input type="number" step="any" id="length" name="length" required value="<?php echo $_POST['length'] ?? ''; ?>">
+            <input type="number" step="any" id="length" name="length" required value="<?php echo sanitize_output($_POST['length'] ?? ''); ?>">
         </div>
         
         <div class="form-group">
             <label for="width">Width (feet):</label>
-            <input type="number" step="any" id="width" name="width" required value="<?php echo $_POST['width'] ?? ''; ?>">
+            <input type="number" step="any" id="width" name="width" required value="<?php echo sanitize_output($_POST['width'] ?? ''); ?>">
         </div>
         
         <div class="form-group">
             <label for="depth">Depth:</label>
-            <input type="number" step="any" id="depth" name="depth" required value="<?php echo $_POST['depth'] ?? ''; ?>">
+            <input type="number" step="any" id="depth" name="depth" required value="<?php echo sanitize_output($_POST['depth'] ?? ''); ?>">
         </div>
         
         <div class="form-group">
