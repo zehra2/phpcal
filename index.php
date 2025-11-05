@@ -28,38 +28,40 @@ $featuredCalculators = [
 ];
 ?>
 
-<div class="hero-section">
-    <h1>Welcome to America Calculator</h1>
-    <p>Your comprehensive collection of 40+ specialized calculators for all your needs</p>
-</div>
+<div class="hero-calculator-wrapper">
+    <div class="hero-section">
+        <h1>Welcome to America Calculator</h1>
+        <p>Your comprehensive collection of 40+ specialized calculators for all your needs</p>
+    </div>
 
-<div class="simple-calculator">
-    <h2>Simple Calculator</h2>
-    <div class="calc-container">
-        <input type="text" id="calcDisplay" class="calc-display" value="0" readonly>
-        <div class="calc-buttons">
-            <button onclick="clearDisplay()" class="btn-operator">C</button>
-            <button onclick="deleteLast()" class="btn-operator">⌫</button>
-            <button onclick="appendToDisplay('/')" class="btn-operator">÷</button>
-            <button onclick="appendToDisplay('*')" class="btn-operator">×</button>
-            
-            <button onclick="appendToDisplay('7')" class="btn-number">7</button>
-            <button onclick="appendToDisplay('8')" class="btn-number">8</button>
-            <button onclick="appendToDisplay('9')" class="btn-number">9</button>
-            <button onclick="appendToDisplay('-')" class="btn-operator">-</button>
-            
-            <button onclick="appendToDisplay('4')" class="btn-number">4</button>
-            <button onclick="appendToDisplay('5')" class="btn-number">5</button>
-            <button onclick="appendToDisplay('6')" class="btn-number">6</button>
-            <button onclick="appendToDisplay('+')" class="btn-operator">+</button>
-            
-            <button onclick="appendToDisplay('1')" class="btn-number">1</button>
-            <button onclick="appendToDisplay('2')" class="btn-number">2</button>
-            <button onclick="appendToDisplay('3')" class="btn-number">3</button>
-            <button onclick="calculate()" class="btn-equals" style="grid-row: span 2;">=</button>
-            
-            <button onclick="appendToDisplay('0')" class="btn-number" style="grid-column: span 2;">0</button>
-            <button onclick="appendToDisplay('.')" class="btn-number">.</button>
+    <div class="simple-calculator">
+        <h2>Simple Calculator</h2>
+        <div class="calc-container">
+            <input type="text" id="calcDisplay" class="calc-display" value="0" readonly>
+            <div class="calc-buttons">
+                <button onclick="clearDisplay()" class="btn-operator">C</button>
+                <button onclick="deleteLast()" class="btn-operator">⌫</button>
+                <button onclick="appendToDisplay('/')" class="btn-operator">÷</button>
+                <button onclick="appendToDisplay('*')" class="btn-operator">×</button>
+                
+                <button onclick="appendToDisplay('7')" class="btn-number">7</button>
+                <button onclick="appendToDisplay('8')" class="btn-number">8</button>
+                <button onclick="appendToDisplay('9')" class="btn-number">9</button>
+                <button onclick="appendToDisplay('-')" class="btn-operator">-</button>
+                
+                <button onclick="appendToDisplay('4')" class="btn-number">4</button>
+                <button onclick="appendToDisplay('5')" class="btn-number">5</button>
+                <button onclick="appendToDisplay('6')" class="btn-number">6</button>
+                <button onclick="appendToDisplay('+')" class="btn-operator">+</button>
+                
+                <button onclick="appendToDisplay('1')" class="btn-number">1</button>
+                <button onclick="appendToDisplay('2')" class="btn-number">2</button>
+                <button onclick="appendToDisplay('3')" class="btn-number">3</button>
+                <button onclick="calculate()" class="btn-equals" style="grid-row: span 2;">=</button>
+                
+                <button onclick="appendToDisplay('0')" class="btn-number" style="grid-column: span 2;">0</button>
+                <button onclick="appendToDisplay('.')" class="btn-number">.</button>
+            </div>
         </div>
     </div>
 </div>

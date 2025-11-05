@@ -165,13 +165,21 @@ body {
     padding: 40px 0;
 }
 
+.hero-calculator-wrapper {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
 .hero-section {
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: white;
-    padding: 60px 20px;
+    padding: 60px 40px;
     text-align: center;
     border-radius: 10px;
-    margin-bottom: 40px;
+    margin-bottom: 0;
 }
 
 .hero-section h1 {
@@ -459,10 +467,8 @@ body {
     padding: 30px;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    margin-bottom: 40px;
-    max-width: 400px;
-    margin-left: auto;
-    margin-right: auto;
+    margin-bottom: 0;
+    width: 100%;
 }
 
 .simple-calculator h2 {
@@ -667,6 +673,15 @@ body {
     
     .dropdown.active .dropdown-menu {
         display: block;
+    }
+    
+    .hero-calculator-wrapper {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .hero-section {
+        padding: 40px 20px;
     }
     
     .hero-section h1 {
