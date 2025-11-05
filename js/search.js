@@ -8,7 +8,18 @@ const calculators = [
     {id: 'cd-interest', name: 'CD Interest Calculator', category: 'Financial', description: 'Calculate Certificate of Deposit returns'},
     {id: 'rv-loan', name: 'RV Loan Calculator', category: 'Financial', description: 'Calculate RV loan payments and total cost'},
     {id: 'stair', name: 'Stair Calculator', category: 'Construction', description: 'Calculate stair dimensions and rise/run'},
-    {id: 'freelance-rate', name: 'Freelance Rate Calculator', category: 'Business', description: 'Calculate freelance hourly rates'}
+    {id: 'freelance-rate', name: 'Freelance Rate Calculator', category: 'Business', description: 'Calculate freelance hourly rates'},
+    {id: 'voltage-drop', name: 'Voltage Drop Calculator', category: 'Technology', description: 'Calculate electrical voltage drop'},
+    {id: 'asphalt', name: 'Asphalt Calculator', category: 'Construction', description: 'Calculate asphalt needed for paving'},
+    {id: 'dave-ramsey-investment', name: 'Dave Ramsey Investment Calculator', category: 'Financial', description: 'Investment growth calculator'},
+    {id: 'markup', name: 'Markup Calculator', category: 'Financial', description: 'Calculate markup and profit margins'},
+    {id: 'overtime', name: 'Overtime Calculator', category: 'Business', description: 'Calculate overtime pay'},
+    {id: 'calculator-bacalaureat', name: 'Calculator Bacalaureat', category: 'Academic', description: 'Calculate Baccalauréat grades'},
+    {id: 'rref', name: 'RREF Calculator', category: 'Math', description: 'Reduced Row Echelon Form calculator'},
+    {id: 'blox-fruits', name: 'Blox Fruits Calculator', category: 'Gaming', description: 'Blox Fruits stats calculator'},
+    {id: 'terminus', name: 'Terminus Calculator', category: 'Gaming', description: 'Call of Duty Terminus calculator'},
+    {id: 'calculadora-de-horas', name: 'Calculadora de Horas', category: 'Business', description: 'Calculate work hours (Spanish)'},
+    {id: 'calculo-da-hora', name: 'Cálculo da Hora', category: 'Business', description: 'Calculate hourly rates (Portuguese)'}
 ];
 
 const searchInput = document.getElementById('searchInput');

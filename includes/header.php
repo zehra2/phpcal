@@ -36,6 +36,8 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
                     <ul class="dropdown-menu">
                         <li><a href="/calculators/cd-interest.php">CD Interest</a></li>
                         <li><a href="/calculators/rv-loan.php">RV Loan</a></li>
+                        <li><a href="/calculators/dave-ramsey-investment.php">Dave Ramsey Investment</a></li>
+                        <li><a href="/calculators/markup.php">Markup</a></li>
                     </ul>
                 </li>
                 <li class="dropdown">
@@ -45,15 +47,34 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
                         <li><a href="/calculators/cubic-yard.php">Cubic Yard</a></li>
                         <li><a href="/calculators/board-foot.php">Board Foot</a></li>
                         <li><a href="/calculators/stair.php">Stair</a></li>
+                        <li><a href="/calculators/asphalt.php">Asphalt</a></li>
                     </ul>
                 </li>
-                <li><a href="/calculators/bottleneck.php">Technology</a></li>
-                <li><a href="/calculators/freelance-rate.php">Business</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">Technology</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/calculators/bottleneck.php">Bottleneck</a></li>
+                        <li><a href="/calculators/voltage-drop.php">Voltage Drop</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">Business</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/calculators/freelance-rate.php">Freelance Rate</a></li>
+                        <li><a href="/calculators/overtime.php">Overtime</a></li>
+                        <li><a href="/calculators/calculadora-de-horas.php">Calculadora de Horas</a></li>
+                        <li><a href="/calculators/calculo-da-hora.php">Cálculo da Hora</a></li>
+                    </ul>
+                </li>
                 <li class="dropdown">
                     <a href="#" class="dropdown-toggle">More</a>
                     <ul class="dropdown-menu">
                         <li><a href="/calculators/palworld-breeding.php">Palworld Breeding</a></li>
+                        <li><a href="/calculators/blox-fruits.php">Blox Fruits</a></li>
+                        <li><a href="/calculators/terminus.php">Terminus</a></li>
                         <li><a href="/calculators/map.php">Map Calculator</a></li>
+                        <li><a href="/calculators/rref.php">RREF Calculator</a></li>
+                        <li><a href="/calculators/calculator-bacalaureat.php">Bacalaureat</a></li>
                     </ul>
                 </li>
             </ul>
