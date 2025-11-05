@@ -4,11 +4,14 @@
 A comprehensive calculator portal website inspired by calculator.net, featuring 40+ specialized calculators built with PHP, HTML, and CSS.
 
 ## Recent Changes
-- **2025-11-05**: Initial project setup
+- **2025-11-05**: Initial project setup and security hardening
   - Created project structure with modular architecture
   - Implemented PHP backend with reusable templates
   - Added 10 fully functional calculators in MVP
   - Designed responsive UI inspired by calculator.net
+  - Implemented XSS protection with input sanitization
+  - Added server-side validation and error handling
+  - Removed all dead links from navigation and search
 
 ## Project Architecture
 - **Backend**: PHP 8.2 (vanilla, no frameworks)
