@@ -1,3 +1,37 @@
+function appendToDisplay(value) {
+    const display = document.getElementById('calcDisplay');
+    if (display.value === '0') {
+        display.value = value;
+    } else {
+        display.value += value;
+    }
+}
+
+function clearDisplay() {
+    document.getElementById('calcDisplay').value = '0';
+}
+
+function deleteLast() {
+    const display = document.getElementById('calcDisplay');
+    if (display.value.length === 1) {
+        display.value = '0';
+    } else {
+        display.value = display.value.slice(0, -1);
+    }
+}
+
+function calculate() {
+    const display = document.getElementById('calcDisplay');
+    try {
+        display.value = eval(display.value.replace('×', '*').replace('÷', '/'));
+    } catch (error) {
+        display.value = 'Error';
+        setTimeout(() => {
+            display.value = '0';
+        }, 1500);
+    }
+}
+
 document.addEventListener('DOMContentLoaded', function() {
     const dropdowns = document.querySelectorAll('.dropdown');
     

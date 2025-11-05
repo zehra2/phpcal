@@ -7,8 +7,16 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo isset($pageTitle) ? $pageTitle . ' - ' : ''; ?>Calculator Portal</title>
+    <title><?php echo isset($pageTitle) ? $pageTitle . ' - ' : ''; ?>America Calculator - Free Online Calculators</title>
+    <meta name="description" content="<?php echo isset($metaDescription) ? $metaDescription : 'America Calculator offers 40+ free online calculators for finance, construction, math, business, and more. Fast, accurate, and easy to use.'; ?>">
+    <meta name="keywords" content="calculator, online calculator, free calculator, <?php echo isset($metaKeywords) ? $metaKeywords : 'financial calculator, construction calculator, math calculator'; ?>">
+    <link rel="canonical" href="<?php echo 'https://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; ?>">
     <link rel="stylesheet" href="/css/style.css">
+    <?php if(isset($schemaData)): ?>
+    <script type="application/ld+json">
+    <?php echo json_encode($schemaData, JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT); ?>
+    </script>
+    <?php endif; ?>
 </head>
 <body>
     <header class="site-header">
@@ -16,7 +24,7 @@ $currentPage = basename($_SERVER['PHP_SELF'], '.php');
             <div class="header-content">
                 <div class="logo">
                     <a href="/index.php">
-                        <h1>Calculator Portal</h1>
+                        <h1>America Calculator</h1>
                     </a>
                 </div>
                 <div class="search-bar">
